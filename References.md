@@ -1,6 +1,4 @@
-# References
-
-## Cryptographic Misuse
+# Cryptographic Misuse
 
 - P. Gutmann, [**Lessons Learned in Implementing and Deploying Crypto Software**](http://www.usenix.org/publications/library/proceedings/sec02/gutmann.html) in *Proceedings of the 11th USENIX Security Symposium, San Francisco, CA, USA, August 5-9, 2002* (D. Boneh, eds.), 2002, pp. 315–325 [[BibTeX](http://dblp.uni-trier.de/rec/bibtex/conf/uss/Gutmann02)]
 
