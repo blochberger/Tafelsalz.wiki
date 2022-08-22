@@ -4,3 +4,4 @@ This is a collection of actual cases of cryptographic pitfalls.
 - [Password Managers: Under the Hood of Secrets Management](https://www.securityevaluators.com/casestudies/password-manager-hacking/), February 19, 2019
 - https://github.com/IBM-Swift/BlueRSA/issues/56, October 22, 2019
 - https://www.schneier.com/blog/archives/2022/03/samsung-encryption-flaw.html, March 4, 2022
+- https://www.schneier.com/blog/archives/2022/08/hyundai-uses-example-keys-for-encryption-system.html, August 22, 2022
